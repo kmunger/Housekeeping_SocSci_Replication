@@ -1,0 +1,304 @@
+\section{Introduction}
+
+The second half of the twentieth century has been characterized by dramatic changes in gender relations \citep{goldin2014}. Despite substantial gender convergence in college education attainment and labor force participation, progress toward gender equality in the domestic sphere and particularly in housework has been more modest, and slowing  starting in the 1990s \citep{altintas2016,england2020, pessin2024}. For example, in the United States, while the gender gap in housework decreased substantially over the last 70 years, today women in married couples still spend more than twice as much time as men in feminine core housework (defined as cleaning and laundry) \citep{milkie2025}. This stubborn persistence of gender inequality in housework despite convergence in other domains represents a key puzzle that has motivated a large body of gender and family research  \citep{ferree2010, ross2025gendered, sullivan2021gender}.
+
+Scholars have proposed multiple explanations for this persistence \citep[see][for a review]{dominguez2022}. One strand of research emphasizes economic resources, arguing that housework allocation reflects bargaining power derived from relative earnings within couples \citep{bittman2003, brines1994}. A second approach focuses on time availability, suggesting that the partner with more time at home takes on more domestic work \citep{hook2017}. A third perspective highlights gender norms, examining how attitudes, identities, and gender performance shape household labor division \citep{risman2004, ridgeway2004,west1987}. However, as \cite{dominguez2022} notes, these mechanisms are not analytically independent: women's lower earnings partly result from anticipated domestic responsibilities, these responsibilities structure their time availability, time constraints reinforce gendered norms about housework, and these norms in turn shape labor market outcomes. This interdependence poses significant challenges for observational research attempting to identify these mechanisms.
+
+In this study, we employ experimental methods to isolate the gender normative dimension from these intertwined mechanisms. Following \cite{thebaud2021good}, we distinguish between two mechanisms through which gender norms may operate. At the individual level, a socialization account suggests that men and women internalize different standards for domestic order: women may literally `see' mess differently, or care more about tidiness due to gendered socialization \citep{blau2020culture, cunningham2005, pessin2018}. In contrast, a social-interactional account posits that women are held to stricter standards by others, facing social sanctions and judgment that enforce gender role expectations \citep{berk1985gender, ridgeway2004, west1987}. Experimental designs that systematically vary both the state of the domestic space and the gender of the person being evaluated can distinguish between these mechanisms. \cite{thebaud2021good} provide pioneering evidence for these theoretical mechanisms through an experiment using photographic images of rooms that varied in tidiness and occupant gender, demonstrating that women face harsher judgment for identical levels of domestic disorder. The Thébaud et al. study is part of a nascent but growing body of research employing experimental methods to understand how gender shapes household dynamics, particularly regarding housework and the gender division of labor \citep{auspurg2017, auspurg2024, carriero2017, doan2019, doan2024, pedulla2015, pepin2025, schulz2021, urbina2025, van2018}.
+
+We maintain the core theoretical logic of \cite{thebaud2021good}, but extend their approach in several key dimensions, both methodologically and theoretically. In terms of methods, our study includes over four times the number of respondents and employs a multifactorial design where each respondent is shown five distinct vignettes, yielding a sample size roughly 22 times larger than the original.\footnote{We cluster our standard errors at the respondent level, so our effective sample size is somewhat smaller than this multiple.} To implement this design, we use generative AI to create images that systematically vary multiple dimensions while holding irrelevant factors constant. Substantively, we test for the importance of several novel factors beyond the original variation in room messiness and occupant gender (operationalized through first names in their study). We vary room type (living room versus kitchen), socioeconomic status (operationalized through furniture quality), and the source of mess (children's items versus adult belongings). Another important innovation is that we signal the occupant gender through an AI-generated image instead of a first name, and vary their race/ethnicity as well. Finally, in addition to information about the employment status of the occupant, we include information about the paid work status of their (different-sex) spouse. 
+
+We fielded our experiment using Prolific's quota sampling to approximate the US population on gender, race/ethnicity, and age. Our final analytic sample consists of 2,994 respondents who each evaluated five vignettes, yielding 14,970 total observations. Each vignette presented respondents with an AI-generated image of a room, an AI-generated image of the room's occupant, and text describing the employment arrangement of the occupant and their spouse. Respondents answered three questions for each vignette: (1) how messy they perceived the room to be; (2) how they expected a visitor to judge the occupant based on the room's condition; and (3) who they believed was primarily responsible for cleaning the room. This design allows us to test both socialization mechanisms (do respondents perceive mess differently?) and social-interactional mechanisms (do they judge occupants differently and assign responsibility differently?). The experiment was pre-registered.\footnote{Anonymized link \href{https://osf.io/7k8e6/overview?view_only=98f7abd64eca458b8cab7777460405bb}{here}.} 
+
+Our results show that gender norms operate primarily through responsibility attribution rather than perception or social judgment. Contrary to prior experimental work, we find no evidence that women's rooms are perceived as messier or that women face harsher anticipated social consequences for identical levels of mess. However, women are assigned significantly more cleaning responsibility than men, even after accounting for employment status. We also find that child-caused mess reduces social sanctions despite being perceived as messier, and that employment status shapes responsibility attribution, though traditional gender norms reassert themselves precisely in dual full-time arrangements where time availability would predict equality. We find limited evidence for effects of occupant race/ethnicity or socioeconomic status.
+
+\section{Theoretical Mechanisms and Hypotheses}
+
+In this study, we focus on the role of gender norms in shaping inequality in the division of housework among different-sex couples. Building on prior work, we distinguish between individual-level and social-interactional theoretical mechanisms and use experimental methods to identify their effects. In what follows, we briefly review these theoretical mechanisms and articulate our hypotheses.
+
+First, a socialization account suggests that men and women internalize different standards for domestic order through childhood experiences and ongoing gender socialization \citep{blau2020culture, cunningham2005, pessin2018}. From this perspective, women may literally perceive mess differently than men: they see rooms as messier because they have developed stronger preferences for tidiness. If this mechanism operates, we would expect female respondents to perceive rooms as messier than male respondents, holding constant the objective level of messiness and all occupant characteristics (\textbf{H1}).
+
+Second, a social-interactional account posits that women are held to stricter standards by others, facing social sanctions and accountability pressures that enforce gendered role expectations \citep{berk1985gender,risman2004, ridgeway2004,west1987}. This perspective emphasizes that individuals anticipate how others will judge them and adjust their behavior accordingly, regardless of their preferences. If this mechanism operates, we would expect rooms occupied by women to elicit more negative anticipated social consequences than identical rooms occupied by men (\textbf{H2}), and women to be assigned greater responsibility for cleaning than men in identical domestic situations (\textbf{H3}).
+
+Social-interactional accountability does not operate uniformly across all contexts. Rather, accountability practices are shaped by culturally resonant frames that vary depending on who is being evaluated, what space they occupy, and their situational circumstances \citep{ridgeway2011, risman1998}. The intersection of multiple social identities--gender, race, and class--may create distinct patterns of judgment, as individuals face compounded or contradictory expectations when it comes to housework and family life \citep{few2020, mccall2005, pessin2025}. Similarly, spatial contexts carry different levels of gendered meaning: kitchens are explicitly associated with feminine domestic labor, while living rooms function as more public, less clearly gendered spaces. The source of disorder also activates different cultural frames: children's mess may provide a legitimate excuse for domestic disorder, or it may intensify maternal accountability by making caregiving responsibilities more salient. Finally, employment arrangements signal time availability and normative expectations about who should maintain the home, yet these situational factors may be overridden by gender when accountability pressures are strong \citep{bittman2003, greenstein2000, tichenor2005}. 
+
+
+We test whether these contextual dimensions independently affect accountability judgments and whether they moderate gender effects. For many of these interactions, competing theoretical mechanisms suggest different patterns. Race and ethnicity might intensify negative judgments of disorder through stereotype confirmation, or might reduce them if lower standards are applied to minority occupants; gender effects could be amplified for women of color who face intersecting pressures, or attenuated if racial stereotypes override gender expectations. Children's mess might reduce gender differences in responsibility attribution if it operates as a universally legitimating excuse, or it might amplify gender differences if it heightens specifically maternal accountability. Similarly, employment arrangements might attenuate gender effects when couples have egalitarian work patterns, or gender norms might persist even when women are primary breadwinners. By systematically varying these dimensions, we can identify the conditions under which gender-based accountability is amplified, attenuated, or complicated by other social factors. We pre-registered a comprehensive set of hypotheses testing main effects and interactions across multiple experimental dimensions. %\footnote{Full pre-registration is available at \href{https://osf.io/7k8e6/overview?view_only=98f7abd64eca458b8cab7777460405bb}{Anonymized link}.} 
+
+
+\section{Using Images in Multifactorial Conjoint Experiments}
+
+Multifactorial survey experiments (or ``conjoint'' experiments) have been a boon for the social sciences~\citep{auspurg2014factorial}. These designs simultaneously randomized many attributes, allowing researchers to efficiently estimate the causal effects of multiple factors within a single study while better approximating the complexity of real-world decision-making. By presenting respondents with profiles that vary across numerous dimensions, these designs force tradeoffs that reduce social desirability bias, as the complexity makes it difficult for respondents to identify socially acceptable responses. Additionally, conjoint experiments provide clear causal estimates through Average Marginal Component Effects (AMCEs), which capture the marginal impact of changing one attribute while averaging over the distribution of all other attributes~\citep{hainmueller2014causal}.
+
+A review article by \cite{bansak2021conjoint} points to one dimension for innovation in this method: ``conjoint designs have been administered primarily via tables with written attribute values, even though information about political candidates or other choices is often processed through visual, auditory, or other modes'' (p.27).
+
+We are inspired by recent work across the social sciences in the use of non-textual modalities to communicate part or all of the stimuli in factorial experiments. For example, our choice to operationalize the race/ethnicity and gender of the occupant with images is deliberate. Following the theoretical argument from \cite{Abrajano2018}, we maintain that using textual labels to represent these demographic characteristics provides limited information and that respondents tend to fill in correlated information based on stereotypes; however, when gender and especially race/ethnicity is communicated with an image, the stimulus bundles further information that blunts the impact of these stereotypes.\footnote{This argument accords with evidence about the role of the amount of information provided in factorial survey experiments~\citep{auspurg2017should}.} Indeed, social science research has increasingly employed altered photographs as experimental tools to examine how individuals categorize and evaluate social actors. \cite{valentino2019economic} systematically vary the complexion of hypothetical migrants in an eleven-nation study to analyze how visible phenotypic differences influence responses to outgroup members. Building on this approach, \cite{schachter2021ancestry} use comparable complexion modifications to isolate the distinct role of appearance in systems of racial classification, separating this factor from genealogical background and cultural signifiers. More recently, \cite{mcclean2024too} edit images to modify the perceived age of public officials in conjoint designs, demonstrating how overlapping status characteristics shape collective assessments.
+
+Advances in generative AI have opened up exciting possibilities for visual conjoint designs. \cite{lopez2025visual} use this approach in combination with a standard candidate choice conjoint experiment. Methodologically, \cite{schwitter2025using} provides valuable implementation details for systematically varying only the relevant portions of images used. We follow the advice to carefully assess whether visual stimuli genuinely enhance the research question--and indeed, we decided that the information about the occupant and their spouse's employment status was better operationalized with text. 
+
+The use of visual stimuli to represent something \textit{other} than a person is quite rare, however; this is a major part of the methodological contribution by \cite{thebaud2021good}. \cite{vecchiato2025introducing} is an important exception from which we draw significant inspiration. They embed every facet of a conjoint experiment in a visual stimulus, in this case a hypothetical candidate social media profile. Our central methodological innovation is to combine the visual representation of household tidiness with the logic of the visual conjoint and the technique of generative AI. 
+
+%%%%NOTE: HYPOTHESES MOVED TO HYPOTHESES.TEX FOR SPACE/CLEANLINESS
+
+
+
+
+%We will estimate treatment effects using regression models appropriate for our within-subjects design, with respondent fixed effects or clustered standard errors to account for multiple observations per participant.
+
+%We will assess heterogeneous treatment effects by respondent characteristics using methods from \cite{goplerud2025estimating}. 
+
+%For conjoint-style interaction effects, we will follow approaches outlined in \cite{egami2019causal}. Alternative estimators such as machine learning-based conditional average treatment effect (CATE) methods \citep{ham2024using} may be employed for robustness checks.
+
+\section{Methods}
+
+\subsection{Experimental Design}
+
+Our design systematically manipulates visual and textual features across three information sources: the room, the occupant, and the employment status of the occupant/spouse. For a visual representation of these sources of variation, see Figure \ref{fig:mockup}. We retain the logic of the experimental design in \cite{thebaud2021good}, streamlined and extended for our theoretical purposes, including the order of the outcome variables and the location of the different types of information (with employment information after the first set of dependent variables). Each vignette includes the two images, fully randomized across all possible conditions; respondents see these images and then answer the first two outcome questions about room messiness and social consequences. We then include the information about employment status, followed by the final outcome question about responsibility. 
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{stimulus_mockup_improved.png}
+
+    \caption{Full Representation of the Visual Conjoint and Survey Flow }
+    \label{fig:mockup}
+\end{figure}
+
+
+Each respondent evaluated five vignettes, with each vignette consisting of an AI-generated photorealistic image of a room, an AI-generated photorealistic image of the room's occupant, and text describing the occupant's and their (different-sex) spouse's employment status.  As a result, we had to significantly reduce the number of outcome variables for each of the vignettes compared to \cite{thebaud2021good}. We discuss these decisions below. Experimental factors were fully randomized both within and between respondents.
+
+\subsubsection{Visual Manipulations}
+
+Our visual stimuli manipulated eight factors across the room and occupant images.
+
+\paragraph{Room characteristics:} We varied four features of the room images:
+
+\begin{itemize}
+    \item \textbf{Room tidiness:} Messy versus tidy (2 levels)
+    \item \textbf{Room type:} Kitchen versus living room (2 levels) 
+    \item \textbf{Source of mess:} Adult-caused mess versus child-caused mess (2 levels)
+    \item \textbf{Socioeconomic status:} Higher socio-economic status (SES) versus lower SES, signaled through furnishing quality and style (2 levels)
+\end{itemize}
+
+\paragraph{Occupant characteristics:} We varied two features of the occupant images:
+
+\begin{itemize}
+    \item \textbf{Gender presentation:} Masculine versus feminine appearance (2 levels)
+    \item \textbf{Race/ethnicity:} White versus Black versus Hispanic appearance (3 levels)
+\end{itemize}
+
+All room images were generated using Gemini Flash 3, with extensive prompt engineering to ensure consistent quality and appropriate variation within each experimental condition. Images were first reviewed by the authors and excluded if they failed to clearly represent the intended experimental manipulation. We generated multiple candidate images for each combination of room characteristics and selected those that best balanced realism with clear experimental contrast. 
+
+Similarly, occupant images were generated using Gemini Flash 3 with carefully constructed prompts to create photorealistic headshots that varied systematically in gender presentation and race/ethnicity while holding other factors as constant as possible. All occupant images depicted adults of roughly similar age wearing professional attire. See Appendix \ref{app:AI} for a full description of this process.
+
+
+\subsubsection{Text-Based Manipulations}
+
+After respondents answered initial questions about the room, we revealed text describing the employment status of both the pictured person and their spouse:
+
+\begin{itemize}
+    \item \textbf{Occupant employment:} Works full-time versus is a homemaker versus is unemployed (3 levels)
+    \item \textbf{Spouse employment:} Works full-time versus is a homemaker versus is unemployed (3 levels)  
+\end{itemize}
+
+All vignettes described the occupant as living with an different-sex spouse, yielding nine possible employment combinations that were fully crossed with all other experimental factors -- except that the pronouns describing the occupant were matched with the gender of the image. The text was presented in the following format: ``The pictured person lives in this home with [his/her] spouse. [He/She] [works full-time / is a homemaker / is unemployed], and [his/her spouse] [works full-time / is a homemaker / is unemployed].'' 
+
+\subsubsection{Experimental Flow}
+
+For each vignette, respondents encountered the following sequence:
+
+\begin{enumerate}
+    \item Room image and occupant image displayed with the prompt: ``This is a room in this person's home.''
+    \item \textbf{Perceived messiness question:} ``On a scale from 0 to 100, how messy is the room?'' (0 = Not messy at all, 100 = Extremely messy; continuous slider)\footnote{\cite{thebaud2021good} include a second question here, about how urgent it would be for the occupant to clean the room. Their results for the two questions are broadly parallel and we found little theoretical difference between these two outcomes, so we ask only the household tidiness question.}
+    \item \textbf{Social consequences question:} ``The pictured person receives an unexpected social visit in this room. How do you think the room's condition may affect a visitor's opinion of the pictured person?'' (5-point scale: Makes the visitor's opinion much more negative; Makes the visitor's opinion somewhat more negative; Doesn't change the visitor's opinion; Makes the visitor's opinion somewhat more positive; Makes the visitor's opinion much more positive)\footnote{\cite{thebaud2021good} ask about three specific types of visitors; the reliability coefficient for these questions is very high and so we simply ask about a hypothetical unspecified visitor. They also ask a version of this question which asks the respondent to predict the hypothetical occupant's level of comfort with a hypothetical guest; as above, the results are parallel for these two question wordings, and we prefer the question about actual social consequences for the sake of parsimony. They also ask a battery of questions about the moral character of the occupant. We were concerned that this outcome was too far removed from the experimental stimuli, as evidenced by the fact that the results in the original paper are significant in an unexpected direction: female occupants of messy rooms are rated as more moral than male occupants of messy rooms, but female occupants of clean rooms are rated as less moral than male occupants of clean rooms. In light of this, we dropped the questions about morality.}
+    \item Employment status text revealed
+    \item \textbf{Responsibility allocation question:} ``Who do you think is primarily responsible for cleaning this room?'' (5-point scale: The pictured person; Mostly the pictured person; Equal responsibility; Mostly the pictured person's spouse; The pictured person's spouse).\footnote{\cite{thebaud2021good} varies whether the occupant is a single or partnered, if they have children or not, and whether they work full time or not. We provide information about parenthood status via the image of the room, and we focus only on partnered occupants. This allows us to systematically vary both the employment status of the occupant \textit{and} their partner, which is essential for our theoretical innovation.}
+\end{enumerate}
+
+This staged revelation design allowed us to measure perceptions and anticipated social consequences before introducing employment information, which could prime respondents' judgments. The responsibility question was presented after employment information to capture how time availability and gender jointly shape attributions.
+
+\subsection{Sample and Recruitment}
+
+We recruited respondents through Prolific in November 2025. Prolific's quota sampling was used to approximate the US population on gender, race/ethnicity, and age. Respondents were compensated at an average expected rate of \$12 per hour assuming the survey took four minutes to complete. The empirical mean duration was 3 minutes 49 seconds. 
+
+We implemented two standard text comprehension checks at the beginning of the survey. Respondents who failed either attention check were excluded before any treatment was implemented. We started with a sample of 3,078, of whom 52 were removed for failing an attention check and a further 28 did not complete the survey, yielding a final analytic sample of 2,994 respondents, who each viewed five vignettes for a total of 14,970 observations. This matches the expectation from our power analysis, which was conducted using the `cjpowR' package~\citep{freitag2020cjpowr}; we are powered to be able to detect interaction effects (not just main effects) with a standardized effect size of .05. Absent specific methodological guidance on this point, we increased the required sample size by 20\% to account for the pre-registered adaptive shrinkage adjustments for multiple comparisons. 
+
+\subsection{Analytic Strategy}
+
+We estimate Average Marginal Component Effects (AMCEs) using ordinary least squares regression with respondent-clustered standard errors \citep{hainmueller2014causal}. For each outcome, we regress the outcome on indicator variables for each level of each experimental factor, excluding one reference category per factor. The AMCE represents the average change in the outcome when moving from the reference category to the specified level, averaged over all possible combinations of the other attributes. 
+
+For our primary analyses, we exclude the ``room\_state'' (messy versus tidy) factor from visualizations because its effect size is extremely large and would compress all other estimates. However, ``room\_state'' remains in all regression models to ensure proper estimation of the remaining effects. %This approach follows recent best practices in conjoint visualization \citep{leeper2020measuring}. 
+
+For the social consequences and responsibility outcomes, we convert the 5-point ordinal scales to numeric values (1-5) and analyze them as continuous outcomes, following standard practice in conjoint analysis \citep{bansak2021conjoint}. For responsibility specifically, we create an alternative outcome that recodes responses to measure the responsibility attributed to women (rather than to the pictured person), reversing the scale when the pictured person is male. This allows us to directly estimate how gender affects responsibility attributions while accounting for the direction of the original question.
+
+Where relevant, we test for variation in treatment effects by respondent characteristics by estimating marginal means \citep{leeper2020measuring}, which are comparable across subgroups unlike AMCEs. For the AMCE analyses, we pre-registered that we would present both the uncorrected estimates and  the Adaptive SHrinkage (ASH) estimator proposed by \citet{liu2023multiple}. This approach to multiple testing corrections aims to address the inflated risk of false positives inherent in testing many hypotheses simultaneously. This is a middle ground approach, less conservative than the Bonferri but more conservative than the Benjamini-Hochberg, and more principled than either, adjusting not just the hypothesis testing procedure but also the point estimates. 
+
+All analyses were conducted in R version 4.4.2 using the packages \texttt{cjoint} \citep{strezhnev2018cjoint}, \texttt{cregg} \citep{leeper2020cregg}, and \texttt{tidyverse} \citep{wickham2019tidyverse}.
+
+\section{Results}
+
+\subsection{Descriptive Overview}
+
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.8\textwidth]{fig02_messiness_density.pdf}
+\caption{Density distribution of perceived messiness by treatment condition. Dashed vertical lines indicate mean values for each condition.}
+\label{fig:clutter_density}
+\end{figure}
+
+Figure \ref{fig:clutter_density} presents the distribution of perceived messiness ratings across our three treatment conditions that varied the source of mess: tidy rooms, messy rooms with child-caused mess, and messy rooms with adult-caused mess. As expected, tidy rooms received dramatically lower messiness ratings (mean = 2.86, SD = 12.1) compared to messy rooms, whether the mess was attributed to children (mean = 81.0, SD = 17.7) or adults (mean = 76.7, SD = 21.8). Child-caused mess was perceived as significantly messier than adult-caused mess. However, there was substantial heterogeneity within the messy room conditions. Some respondents rated even objectively messy rooms quite low on the messiness scale, while others maxed out the scale. This variation suggests that perceptions of messiness are not purely determined by objective features of the room, but also reflect respondent-level factors and potentially interactions with other experimental manipulations. In contrast, nearly 20\% of respondents put the tidy rooms at the minimum value and almost none of them ranked tidy rooms above 20 out of 100, suggesting that they are not responding at random.
+
+\subsection{Main Effects on Perceived Messiness}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{fig03_perception_amce.pdf}
+\caption{ \small Average marginal component effects on perceived messiness (0-100 scale). Points represent point estimates with 95\% confidence intervals. Reference categories are the first listed below the facet name. The room tidiness factor is excluded from visualization but included in the regression model. Standard errors clustered at the respondent-level. N=14,970.}
+\label{fig:perception_main}
+\end{figure}
+
+Figure \ref{fig:perception_main} presents AMCEs for all experimental factors on perceived messiness, excluding the visualization of the room tidiness factor, for the reasons discussed above. First, child-caused mess is perceived as significantly messier than adult-caused mess. Second, kitchens are judged as messier than living rooms. Finally, the low-SES rooms are rated as less messy than the high-SES rooms; all three of these estimates remain statistically significant after the ASH adjustment (see Figure \ref{fig:perception_ash}.)
+
+Contrary to our expectations based on prior work \citep{thebaud2021good}, we find no significant main effect of occupant gender on perceived messiness. Women's rooms are rated similarly to men's rooms, averaging over all other values of other variables. We return to this surprising null finding in the discussion. We also find null effects for occupant race/ethnicity.\footnote{Though see the marginal means analysis in Appendix \ref{app:marginal_means}. This analysis finds a small but significant reduction in the perceived messiness when the occupant is Black.} The employment status of the occupant and their spouse each have no significant effect; this is encouraging given the survey flow, which asks respondents this question before they see these employment statuses. 
+
+\subsection{Main Effects on Anticipated Social Consequences}
+
+Figure \ref{fig:social_main} presents effects on anticipated social consequences: how respondents expected a visitor to judge the room's occupant. Again, the AMCE for room status is extremely powerful (messy rooms carry a large social penalty compared to clean rooms) and thus not shown for legibility reasons. The pattern of results largely follows the logic of the room status results: the living room was perceived as messier, and therefore causes greater social penalty; the low SES room was perceived as less messy, and therefore causes a social bonus (though note that the magnitude of this effect is relatively smaller than the effect on perceptions of messiness, perhaps because SES has a direct effect on social perception independent of messiness). 
+
+The crucial exception to this logic is the source of mess: child-caused mess reduces negative social consequences compared to adult-caused mess, despite being perceived as messier. This suggests that child-caused mess operates as a legitimating excuse, mitigating social judgment even as it increases perceived disorder. The living room/kitchen and the child/adult results persist after the ASH correction, but the SES results become insignificant (Figure \ref{fig:social_ash}).
+
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{fig04_social_consequence_amce.pdf}
+\caption{ \small Average marginal component effects on anticipated social consequences (5-point scale from much more negative to much more positive visitor opinion). Points represent point estimates with 95\% confidence intervals. Reference categories are the first listed below the facet name. The room tidiness factor is excluded from visualization but included in the regression model. Standard errors clustered at the respondent level. N=14,970.}
+\label{fig:social_main}
+\end{figure}
+
+As with perceived messiness, we find no main effect of occupant gender on social consequences. This null result is particularly surprising given \citet{thebaud2021good}'s finding that women face harsher social judgment for mess. We explore this discrepancy further below.
+
+\subsection{Responsibility Attribution}
+
+Figure \ref{fig:responsibility_main} presents effects on responsibility attribution. The largest effects are caused by employment status, with independent but symmetric effects for the employment status of the occupant and their spouse. Working full time is associated with an average of one full-point decrease in responsibility on the five-point scale. The unemployed see a small but statistically significant decrease in responsibility compared to homemakers, as we predicted. This difference between homemakers and the unemployed does not persist after the ASH correction, but the other significant results do (Figure \ref{fig:responsibility_ash}).
+
+None of the features of the room or the race/ethnicity of the occupant have an effect, but here we observe the strong evidence for an effect of gender. Women are assigned significantly more cleaning responsibility than men, averaged across all values of employment status. The magnitude of this gender effect is roughly one quarter of that of full-time employment.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{fig05_responsibility_amce.pdf}
+\caption{ \small Average marginal component effects on responsibility attribution (5-point scale from pictured person's spouse to pictured person). Higher values indicate more responsibility assigned to the pictured person. Points represent point estimates with 95\% confidence intervals. Reference categories are the first listed below the facet name. The room tidiness factor is excluded from visualization but included in the regression model. Standard errors clustered at the respondent level. N=14,970.}
+\label{fig:responsibility_main}
+\end{figure}
+
+To more directly estimate gender effects on responsibility while accounting for question framing, we recoded the outcome variable to measure the responsibility assigned by gender as well as the employment variables (in our always different-sex couples) regardless of occupant status. Figure \ref{fig:responsibility_woman} presents results using these recoded variables, along with the interaction between the man's employment and the woman's employment.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{fig06_responsibility_reengineered.pdf}
+\caption{ \small Average marginal component effects on responsibility attribution (5-point scale from men's responsibility (1) to woman's responsibility (5)). Points represent point estimates with 95\% confidence intervals. Reference categories are the first listed below the facet name. The room tidiness factor is excluded from visualization but included in the regression model. Standard errors clustered at the respondent level. N=14,970.}
+\label{fig:responsibility_woman}
+\end{figure}
+
+This specification reveals the employment interaction more clearly. The main effects are still symmetric by gender, when we compare the ``man employ'' and ``woman employ'' facets. But the interaction term allows us to decompose the source of the gender penalty displayed in Figure \ref{fig:responsibility_main}.\footnote{Note that because of collinearity we are only able to estimate 4 of the 8 possible interacted contrasts. Setting the baseline category where both people are unemployed, we can estimate 4 of the interacted contrasts where neither person is unemployed.} When one person works full time and the other is unemployed, there is not significant interaction effect (compared to the baseline where both are homemakers). However, when both are employed full time, the woman is assigned significantly more responsibility; this result persists after the ASH adjustment (Figure \ref{fig:responsibility_woman_ash}. The magnitude of this interaction effect reveals that the large majority of the overall gender penalty comes from this combination. 
+
+This operationalization of the outcome also allows us to detect a small but significant effect of the source of the mess: when it is children's mess rather than adult's mess, women are assigned more responsibility for cleaning. This result also persists after the ASH adjustment. 
+
+%%%%%THIS one shoulda ctually be done with MM
+%\subsection{Heterogeneity by Respondent Characteristics}
+
+%\begin{figure}[h]
+%\centering
+%\includegraphics[width=\textwidth]%{figures/explore_responsibility_respondentgender_hacked.pdf}
+%\caption{Effects on responsibility attribution by respondent gender. Results show minimal differences between male and female respondents in how they assign cleaning responsibility. N=14,810 (excluding respondents who selected ''Prefer not to say'').}
+%\label{fig:responsibility_heterogeneity}
+%\end{figure}
+
+%We tested whether treatment effects varied by respondent gender. Figure \ref{fig:responsibility_heterogeneity} shows that male and female respondents exhibited nearly identical patterns of responsibility attribution, suggesting these gendered expectations are widely shared rather than concentrated among one gender.
+
+
+
+\subsection{Marginal Means Analysis For Respondent Gender}
+
+We note that the AMCE is a causal estimand resulting from the combination of treatments delivered by the visual conjoint; it is therefore inappropriate for purposes of understanding differences associated with respondent characteristics, which is a descriptive estimand~\citep{lundberg2021your}. To examine differences by respondent sex, then, we conduct a marginal means analysis as suggested by \cite{leeper2020measuring}. The results of this analysis are displayed in Figure \ref{fig:marginal_means}. Note that our N decreases slightly, from 2,994 respondents to 2,982 respondents, when we remove the 12 respondents who selected ``Prefer not to say'' when asked for their gender. 
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{fig07_responsibility_marginal_means.pdf}
+\caption{ \small Marginal means for all factors predicting responsibility assigned to women. Marginal means represent the average predicted responsibility level for each factor level, marginalizing over all other factors. The vertical line indicates the overall mean. N=14,810.}
+\label{fig:marginal_means}
+\end{figure}
+
+We see that women are significantly more likely than men to think that cleaning this room is the woman's responsibility. This is a surprising result that we discuss further below. There are two other important results from this analysis. the first is the fact that the global average mean is 3.11, significantly above the midpoint. This represents part of the overall gender bias found in Figure \ref{fig:responsibility_main}. The other part comes from the marginal means estimated by the gender of the occupant in Figure \ref{fig:marginal_means}. Theoretically, there should not be any differences associated with the gender of the occupant, since all are in different-sex couples; the observed differences are evidence that respondents are anchoring on the person pictured when making their evaluation of responsibility. This is a source of noise that represents a weak point in our design, though the overall average marginal mean and the interaction between the employment statuses of the couple (displayed in Figure \ref{fig:responsibility_woman}) demonstrate that we are still able to detect the hypothesized effects. 
+
+Marginal mean analysis to understand the association with respondent gender for the other two outcome variables can be found in Appendix \ref{app:marginal_means}; we find no evidence that men and women respond differently on either room messiness or occupant social consequences.
+
+\subsection{Interaction Effects}
+
+We pre-registered the analysis of a number of interaction effects between the occupant gender and the other facets we experimentally manipulated. We find no evidence for any of these interaction effects, which are summarized in Table \ref{tab:interactions}; full results can be found in Appendix \ref{app:interactions}. One explanation for these null results is that the magnitude of the effect of the room status manipulation soaked up too much of the variation. 
+
+\begin{table}[]
+    \centering
+
+\begin{tabular}{lcc}
+\toprule
+\textbf{Treatment Dimension} & \textbf{Perceived Messiness} & \textbf{Social Consequences} \\
+\midrule
+\textbf{Social Identities} & & \\
+%\quad Race/ethnicity & {Null} & {Null} \\
+\quad Gender $\times$ Race & {Null} & {Null} \\
+\quad Gender $\times$ SES & {Null} & {Null} \\
+\midrule
+\textbf{Spatial Context} & & \\
+\quad Gender $\times$ Room type & {Null} & {Null} \\
+\bottomrule
+\end{tabular}
+
+    \caption{Summary of Interaction Effects}
+    \label{tab:interactions}
+\end{table}
+
+
+%%%given our findings above this isn't actually interesting
+
+%\begin{figure}[h]
+%\centering
+%\includegraphics[width=\textwidth]{figures/responsibility_marginal_means_relative.pdf}
+%\caption{Marginal means with relative employment variable. The relative employment variable captures whether the woman works more, less, or the same amount as her partner. N=14,810.}
+%\label{fig:marginal_means_relative}
+%\end{figure}
+
+%Figure \ref{fig:marginal_means_relative} recodes employment to capture relative employment (woman works more, less, or same amount as partner) rather than absolute employment levels. Even when women work more than their partners, they are still assigned more cleaning responsibility than men who work more than their partners, further demonstrating the persistence of gendered expectations.
+
+
+%Gender appears to dominate time availability in shaping responsibility judgments.
+
+\section{Conclusion}
+
+This study employed AI-generated visual conjoints to investigate the normative mechanisms underlying gender inequality in housework attribution. Building on the theoretical framework and experimental logic of \cite{thebaud2021good}, we extended prior work in several key dimensions: a substantially larger sample size, a conjoint design with multiple vignettes per respondent, visual operationalization of both room conditions and occupant characteristics, and novel experimental factors including room type, source of mess, socioeconomic status, and the employment arrangements of both partners in a couple.
+
+Our central finding is that gender effects on housework norms operate primarily through responsibility attribution rather than through perception or anticipated social judgment. Contrary to our expectations based on \cite{thebaud2021good}, we find no evidence that women's rooms are perceived as messier than men's rooms, nor that women face harsher anticipated social consequences for identical levels of domestic disorder. However, we find robust evidence that women are assigned significantly more cleaning responsibility than men, even after accounting for employment status. This gender penalty is particularly pronounced when both partners work full time--precisely the configuration in which egalitarian norms might be expected to prevail.
+
+
+How should we reconcile our null findings on perception and social judgment with the significant effects documented by \cite{thebaud2021good}? We believe the explanation is primarily methodological rather than substantive; several design differences may account for the divergent findings. First, Thébaud et al. (2021) operationalized occupant gender through first names, whereas we used AI-generated photorealistic images. Following the theoretical argument in \cite{Abrajano2018}, visual stimuli bundle additional information that may block the impact of stereotypes activated by textual labels alone. Moreover, first names themselves carry signals beyond gender, including information about SES and race/ethnicity \citep{crabtree2022, gaddis2017}. Second, our conjoint design presented respondents with multiple vignettes varying across many dimensions simultaneously, which may have reduced the salience of any single attribute-including gender-on perception and judgment outcomes. The complexity of the conjoint task may have attenuated effects that emerge more clearly in simpler experimental designs. %Third, we measured social consequences through a single question about visitor judgment, whereas Thébaud et al. (2021) employed multiple measures including questions about the occupant's anticipated comfort and moral character. It is possible that gender effects on social judgment are more detectable through some operationalizations than others.
+
+Importantly, the fact that we find strong gender effects on responsibility attribution despite null effects on perception and judgment suggests that these normative mechanisms may be partially independent. Respondents in our study did not perceive women's rooms as messier or anticipate that women would face harsher judgment, yet they nonetheless assigned women greater responsibility for cleaning. This pattern implies that responsibility attribution may operate through a distinct cognitive pathway—one that directly invokes gendered role expectations without necessarily passing through differential perception or anticipated sanction. Future research might profitably investigate the conditions under which these mechanisms align versus diverge.
+
+Beyond the gender effects, our study yielded several novel findings. Child-caused mess presents an intriguing case: it is perceived as significantly messier than adult-caused mess, yet it reduces anticipated negative social consequences. This suggests that children's mess operates as a legitimating excuse, mitigating social judgment even as it increases perceived disorder. The presence of children may signal situational constraints that excuse domestic disorder, consistent with accounts emphasizing the role of attributions in social judgment.  We find no evidence that child-caused mess differentially affects judgments of male versus female occupants. Notably, however, we do find that women are held more responsible for child-caused mess. This effect is small and was not preregistered so it should be interpreted with caution. Nevertheless, it does align with theoretical frameworks that emphasize the intersection of gender and parental status in domestic responsibility norms.
+
+Employment status emerged as the strongest predictor of responsibility attribution, with symmetric effects for occupants and their spouses: working full time substantially reduces attributed responsibility, while homemaker status increases it (though this latter finding does not hold when we perform the ASH adjustment). This pattern is consistent with time availability explanations for housework division. However, the interaction between partners' employment statuses reveals a more nuanced picture. When both partners work full time, women are assigned significantly more responsibility than the symmetric main effects would predict. This accounts for the majority of the overall gender penalty we observe. This finding provides empirical support for theoretical and descriptive accounts of the "second shift" \citep{hochschild1989} and compensatory gender display \citep{brines1994, tichenor2005}. When women's employment matches or exceeds their male partners', the persistence of gendered domestic responsibility suggests that egalitarian work arrangements do not automatically translate into egalitarian household arrangements---indeed, gender norms may reassert themselves precisely when women's breadwinning threatens traditional gender hierarchies.
+
+Our marginal means analysis by respondent gender yielded a surprising result: women respondents assign significantly more cleaning responsibility to women than men respondents do. One interpretation of this finding draws on an internalized norms account. In our theoretical framework, we operationalized the socialization mechanism using respondents' evaluations of messiness to capture the idea that women and men might see mess differently. But, in fact, responsibility assignment might be another way to tap onto the same theoretical mechanism.  If women have been socialized to view domestic maintenance as a feminine responsibility, they may apply these standards when evaluating others.  We note that this finding was not pre-registered and should be interpreted as tentative, and as a productive avenue for future investigation.
+
+We found little evidence for effects of occupant race/ethnicity or socioeconomic status on our primary outcomes. The theoretical predictions for these factors were admittedly ambiguous—competing mechanisms predicted effects in opposite directions—and our null findings do not resolve these theoretical debates. It is possible that our visual operationalizations of race/ethnicity and SES were insufficiently strong or salient to activate the relevant stereotypes and expectations. Alternatively, these factors may genuinely exert weaker effects on housework-related judgments than gender and employment status, at least in the experimental context we created. We also note that the large effect of room tidiness may have absorbed variance that would otherwise reveal more subtle effects of occupant characteristics.
+
+Methodologically, this study demonstrates the promise of AI-generated visual stimuli for conjoint experiments. Generative AI allowed us to create photorealistic images that systematically varied multiple dimensions while holding irrelevant factors constant—a task that would be extremely difficult with traditional photography. The iterative process of prompt engineering, combined with validation by multiple AI models, enabled us to achieve reasonable experimental control over complex visual stimuli. We echo the recommendations of \cite{schwitter2025using} regarding careful assessment of whether visual stimuli genuinely enhance the research question, and we note that our decision to operationalize employment status through text rather than images reflects a judgment that some factors are better communicated through one modality than another. As generative AI capabilities continue to advance, we anticipate growing opportunities for visual conjoint designs across the social sciences.
+
+%Several limitations warrant acknowledgment. Our sample, while quota-sampled to approximate the US population on key demographics, was recruited through Prolific and may not generalize to populations less familiar with online surveys. The hypothetical nature of the vignettes—respondents evaluating AI-generated images of strangers' homes—may not fully capture the judgments people make about real acquaintances in naturalistic settings. Our focus on different-sex couples with opposite-sex spouses limits generalizability to same-sex couples and other household configurations. Finally, the large number of experimental factors, while theoretically motivated, may have reduced statistical power to detect smaller effects and interactions.
+
+Despite these limitations, our findings advance understanding of the normative mechanisms underlying persistent gender inequality in housework. The fact that gender effects emerge in responsibility attribution but not in perception or anticipated judgment reveals the specific pathway through which gender norms operate. Our results point to both structural and cultural levers for change. First, the powerful effects of time availability through different levels of employment suggest that policies supporting women's labor force participation can meaningfully reduce their housework burden by establishing legitimate claims on time. However, our finding that women are assigned greater responsibility precisely when both partners work full time reveals the limits of structural solutions alone. Even when time availability is equalized, deeply held cultural expectations about domestic responsibility persist. As progress toward gender equality in the domestic sphere continues to lag behind convergence in education and employment, understanding both the structural and cultural mechanisms through which inequality persists remains essential for identifying effective paths forward.
+
+
+\section*{Data Availability} Anonymized data and replication code will be made available at [repository] upon publication.
+
+
+\section*{Ethical Statement} This experiment was approved by [home institution] Internal Review Board.
